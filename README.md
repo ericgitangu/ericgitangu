@@ -30,5 +30,8 @@ LinkedIn: https://www.linkedin.com/in/ericgitangu
 
 [![CoderCard for @deveric](https://coderlegion.com/codercard/deveric.svg)](https://coderlegion.com/user/deveric?ref=6670&utm_source=codercard&utm_medium=embed)
 
-## Engage me on tech talks dev.to <https://developer.ericgitangu.com/blog>
+## Engage me on tech talks dev.to
+
+Blogs: <https://developer.ericgitangu.com/blog>
+
 [![DEV](https://media2.dev.to/dynamic/image/quality=100/https://dev-to-uploads.s3.amazonaws.com/uploads/logos/resized_logo_UQww2soKuUsjaOGNB38o.png)](https://dev.to/ericgitangu)
