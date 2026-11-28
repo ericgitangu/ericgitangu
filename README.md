@@ -9,17 +9,20 @@ Polyglot backend / platform / security engineer — I move between languages and
 Platform architecture and system design for distributed, production systems. Application security and payments engineering — PCI DSS posture, idempotent money paths. Backend and full-stack delivery, from data model to release.
 
 ## Tech I work in
+
 Expert: JavaScript, TypeScript, Node.js, Python, FastAPI, Next.js, React, PostgreSQL, Redis, AWS, Docker, CI/CD, Distributed Systems, System Design, AppSec / PCI DSS.
 
 Advanced: Java / Spring Boot, C# / .NET, Rust, Go, Kubernetes, Terraform, Kafka / RabbitMQ, GCP, MongoDB, GraphQL, ML, C++.
 
 ## Background
+
 Senior Full Stack Engineer, Architecture & Security — Moovn Technologies (Feb 2026–present). Earlier: Director of Engineering at Vishnu Systems (ML security for medical devices) and Team Lead at ENGIE Energy Access. BSc Computer Science (minor Mathematics), University of Massachusetts Lowell.
 
 ## Where to find me
 
 Based in Nairobi. U.S. Permanent Resident (authorized to work in the U.S.); open to remote.
 
-Portfolio: https://developer.ericgitangu.com — LinkedIn: https://www.linkedin.com/in/ericgitangu
+Portfolio: https://developer.ericgitangu.com
+LinkedIn: https://www.linkedin.com/in/ericgitangu
 
 [![CoderCard for @deveric](https://coderlegion.com/codercard/deveric.svg)](https://coderlegion.com/user/deveric?ref=6670&utm_source=codercard&utm_medium=embed)
