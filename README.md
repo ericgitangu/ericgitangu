@@ -31,4 +31,4 @@ LinkedIn: https://www.linkedin.com/in/ericgitangu
 [![CoderCard for @deveric](https://coderlegion.com/codercard/deveric.svg)](https://coderlegion.com/user/deveric?ref=6670&utm_source=codercard&utm_medium=embed)
 
 ## dev.to
-[![DEV](https://dev.to/)](https://dev.to/ericgitangu)
+[![DEV](https://dev.to/ericgitangu)](https://dev.to/ericgitangu)
