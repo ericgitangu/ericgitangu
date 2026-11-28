@@ -25,4 +25,9 @@ Based in Nairobi. U.S. Permanent Resident (authorized to work in the U.S.); open
 Portfolio: https://developer.ericgitangu.com
 LinkedIn: https://www.linkedin.com/in/ericgitangu
 
+## CoderLegion (growing)
+
 [![CoderCard for @deveric](https://coderlegion.com/codercard/deveric.svg)](https://coderlegion.com/user/deveric?ref=6670&utm_source=codercard&utm_medium=embed)
+
+## dev.to
+[DevTo](https://dev.to/ericgitangu)
