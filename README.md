@@ -26,6 +26,8 @@ Portfolio: https://developer.ericgitangu.com
 
 LinkedIn: https://www.linkedin.com/in/ericgitangu
 
+Discord: https://developer.ericgitangu.com/community (Deveric Engineering, where I share projects and every engineering write-up)
+
 ## CoderLegion (growing)
 
 [![CoderCard for @deveric](https://coderlegion.com/codercard/deveric.svg)](https://coderlegion.com/user/deveric?ref=6670&utm_source=codercard&utm_medium=embed)
