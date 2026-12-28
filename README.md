@@ -1,5 +1,7 @@
 # Hi, I'm Eric Gitangu (Deveric)
 
+[![Discord](https://img.shields.io/badge/Discord-Deveric%20Engineering-5865F2?logo=discord&logoColor=white)](https://discord.gg/dEHBw9dVP5)
+
 Senior Software Engineer & Platform Architect — I own architecture and security at Moovn Technologies (a Mastercard partner). 11 years building and operating production systems across fintech, healthcare, energy access, and logistics.
 
 Polyglot backend / platform / security engineer — I move between languages and stacks to fit the problem rather than the habit.
